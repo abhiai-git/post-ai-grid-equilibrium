@@ -1,4 +1,4 @@
-# ⚡ ai-ate-the-grid
+# ai-ate-the-grid
 
 ## When AI Ate the Grid: A Game-Theoretic Autopsy of America's Post-AI Power Crisis
 
@@ -6,7 +6,7 @@ This project analyzes how AI infrastructure (LLM training clusters, GPU data cen
 
 ---
 
-## 🔑 Setup: EIA API Key
+## Setup: EIA API Key
 
 This notebook uses live data from the U.S. Energy Information Administration (EIA) API. You need a **free API key**:
 
